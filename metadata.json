@@ -1,0 +1,8 @@
+{
+  "name": "مواقيت الصلاة",
+  "description": "لوحة معلومات ذكية ومتميزة لعرض مواقيت الصلاة والتاريخ الهجري والآيات القرآنية بتصاميم متحركة رائعة تتكيف مع جميع الشاشات.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
